@@ -1,0 +1,20 @@
+{
+  "name": "duckduckgo_mcp_server",
+  "package": "duckduckgo-mcp-server",
+  "version": "1.0.0",
+  "title": "مكتبة duckduckgo_mcp_server — مكتبة duckduckgo_mcp_server للغة APL للغة APL",
+  "description": "مكتبة duckduckgo_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة duckduckgo_mcp_server.",
+  "entry": "duckduckgo_mcp_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "duckduckgo-mcp-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "duckduckgo_mcp_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-duckduckgo_mcp_server"
+}
